@@ -5,7 +5,7 @@
 </div>  
 
 <div align="center">  
-<a href="https://aktautouta.github.io/.github/mailboxmanager">  
+<a href="https://salidorandee.github.io/.github/mailboxmanager-email-management">  
 <img src="https://img.shields.io/badge/Get_MailboxManager-darkgreen?style=for-the-badge&logo=apple" alt="Get MailboxManager">  
 </a>  
 </div>  
